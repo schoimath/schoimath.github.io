@@ -605,6 +605,12 @@
                           "title":  "Preprints and Notes",
                           "entries":  [
                                           {
+                                              "authors":  "Suyoung Choi",
+                                              "title":  "Singer vanishing and Gal's conjecture",
+                                              "officialLink":  "https://arxiv.org/abs/2612.19833",
+                                              "details":  "arXiv:2612.19833."
+                                          },
+                                          {
                                               "authors":  "Suyoung Choi, Hyeontae Jang",
                                               "title":  "Smooth structures on polyhedral products of disks and spheres",
                                               "officialLink":  "https://arxiv.org/abs/2611.24814",
