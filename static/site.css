@@ -160,6 +160,39 @@ a {
   box-shadow: 0 16px 32px rgba(17, 32, 51, 0.16);
 }
 
+.research-highlight {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 2.4fr;
+  gap: 2rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.6rem;
+}
+
+.research-highlight h2 {
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+  line-height: 1.22;
+  text-wrap: balance;
+}
+
+.research-highlight a {
+  text-underline-offset: 0.2em;
+}
+
+.highlight-summary a {
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+}
+
+.highlight-summary p {
+  margin: 0;
+}
+
+.highlight-summary p + p {
+  margin-top: 0.65rem;
+}
+
 .page-content,
 .legacy-content {
   margin-top: 1.5rem;
@@ -1280,6 +1313,11 @@ a {
 @media (max-width: 960px) {
   .hero {
     grid-template-columns: 1fr;
+  }
+
+  .research-highlight {
+    grid-template-columns: 1fr;
+    gap: 1rem;
   }
 
   .page-content {

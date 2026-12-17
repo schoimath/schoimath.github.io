@@ -1,4 +1,5 @@
 {
+  "15th International Conference on Learning Representations (ICLR 2027)": { "id": "iclr-2027", "name": "15th International Conference on Learning Representations (ICLR 2027)", "heading": "ICLR 2027", "sortName": "ICLR 2027", "url": "https://iclr.cc/Conferences/2027" },
   "40th International Symposium on Computational Geometry (SoCG 2024)": { "id": "socg-2024", "name": "40th International Symposium on Computational Geometry (SoCG 2024)", "heading": "SoCG 2024", "sortName": "SoCG 2024" },
   "Adv. Math.": { "id": "adv-math", "name": "Adv. Math.", "sortName": "Adv. Math." },
   "Algebr. Geom. Topol.": { "id": "algebr-geom-topol", "name": "Algebr. Geom. Topol.", "sortName": "Algebr. Geom. Topol." },

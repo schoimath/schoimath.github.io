@@ -587,6 +587,13 @@
                          "title":  "Conference Proceedings",
                          "entries":  [
                                          {
+                                             "authors":  "Meiyan Kang, Kohei Nishiura, Suyoung Choi, Shizuo Kaji",
+                                             "title":  "Relative Topology as a Supervisory Signal for Long-Range Dependency",
+                                             "officialLink":  "https://openreview.net/forum?id=VT7szMULGr",
+                                             "venue":  "15th International Conference on Learning Representations (ICLR 2027)",
+                                             "details":  "accepted."
+                                         },
+                                         {
                                              "authors":  "Hee-Hwan Ryu, Suyoung Choi, Song-Hun Chong, Tae-Young Kim, Jiyun Lee, Meiyan Kang",
                                              "title":  "Machine learning-based classification of underground utility counts using electrical resistance numerical module",
                                              "venue":  "The 2024 World Congress on Advances in Civil, Environmental, and Materials Research (ACEM24)",

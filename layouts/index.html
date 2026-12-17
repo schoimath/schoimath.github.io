@@ -19,6 +19,16 @@
     <div class="hero-photo-wrap">
       <img class="hero-photo" src="{{ site.Params.photo | relURL }}" alt="{{ site.Params.author }}">
     </div>
+    {{ with .Params.highlight }}
+    <section class="research-highlight" aria-labelledby="highlight-title">
+      <div>
+        <p class="eyebrow">Research highlight</p>
+        <h2 id="highlight-title">{{ .title }}</h2>
+        <a href="https://arxiv.org/abs/{{ .arxiv }}">arXiv:{{ .arxiv }} <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="highlight-summary">{{ $.Content }}</div>
+    </section>
+    {{ end }}
   </header>
 
   <main class="page-content page-content-home">
