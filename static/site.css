@@ -161,18 +161,24 @@ a {
 }
 
 .research-highlight {
-  grid-column: 1 / -1;
   display: grid;
   grid-template-columns: 1fr 2.4fr;
+  align-items: center;
   gap: 2rem;
-  border-top: 1px solid var(--line);
-  padding-top: 1.6rem;
 }
 
 .research-highlight h2 {
   margin: 0 0 0.6rem;
   font-size: clamp(1.35rem, 2vw, 1.65rem);
   line-height: 1.22;
+  text-wrap: balance;
+}
+
+.highlight-subtitle {
+  margin: 0 0 0.8rem;
+  color: var(--muted);
+  font-style: italic;
+  line-height: 1.4;
   text-wrap: balance;
 }
 
@@ -193,6 +199,7 @@ a {
   margin-top: 0.65rem;
 }
 
+.research-highlight,
 .page-content,
 .legacy-content {
   margin-top: 1.5rem;
@@ -208,6 +215,14 @@ a {
 
 .legacy-content {
   grid-area: content;
+}
+
+.page-content-home > .legacy-content {
+  margin-top: 0;
+}
+
+.research-highlight,
+.legacy-content {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -1331,6 +1346,7 @@ a {
     position: static;
   }
 
+  .research-highlight,
   .legacy-content {
     padding: 1.25rem;
   }
