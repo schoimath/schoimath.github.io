@@ -48,6 +48,12 @@ sections:
 
   - title: "Hosted Researchers"
     peopleItems:
+      - authorKey: "Yuanxin Guan"
+        start: "Dec 2026"
+        end: "present"
+      - authorKey: "Tao Gong"
+        start: "Dec 2026"
+        end: "present"
       - authorKey: "Younghan Yoon"
         start: "Mar 2026"
         end: "present"
